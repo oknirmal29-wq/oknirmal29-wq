@@ -6,27 +6,26 @@
   <img src="https://github.com/oknirmal29-wq.png" width="150" style="border-radius:50%;" alt="Nirmalraj's GitHub avatar"/>
 </p>---
 
-🧑‍💻 About Me
+👨‍💻 About Me
 
 class Developer:
     def __init__(self):
         self.name = "Nirmalraj A"
         self.role = "Student / Fresher"
-        self.language = ["Python"]
+        self.skills = ["Python"]
         self.goal = "Software Developer"
-        self.current_focus = "Learning and Building Projects"
 
-    def say_hi(self):
-        print("Thanks for visiting my GitHub profile!")
+    def introduce(self):
+        print("Hello! Welcome to my GitHub profile!")
 
 me = Developer()
-me.say_hi()
+me.introduce()
 
-- 🔭 Currently learning and improving my programming skills.
-- 🌱 Focused on Python development.
-- 💡 Interested in software development and problem solving.
-- 🎯 Goal: Become a skilled Software Developer.
-- 🚀 Believe in continuous learning and practical projects.
+- 🔭 Currently improving my programming skills.
+- 🌱 Learning Python development.
+- 💡 Interested in software development.
+- 🎯 Aspiring Software Developer.
+- 🚀 Building projects and learning every day.
 
 ---
 
